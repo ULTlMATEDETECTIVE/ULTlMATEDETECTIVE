@@ -1,2 +1,2 @@
 <p align="center">
-<img img width="500" height="400" src="https://files.catbox.moe/rbbpp3.png" />
+<img img width="1000" height="600" src="https://files.catbox.moe/rbbpp3.png" />
